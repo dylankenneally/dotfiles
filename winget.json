@@ -9,10 +9,10 @@
 					"PackageIdentifier" : "XP8CBJ40XLBWKX"
 				},
 				{
-					"PackageIdentifier" : "XPDCFJDKLZJLP8"
+					"PackageIdentifier" : "XP9KHM4BK9FZ7Q"
 				},
 				{
-					"PackageIdentifier" : "XP9KHM4BK9FZ7Q"
+					"PackageIdentifier" : "XPDCFJDKLZJLP8"
 				}
 			],
 			"SourceDetails" : 
@@ -27,55 +27,19 @@
 			"Packages" : 
 			[
 				{
-					"PackageIdentifier" : "Git.Git"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.Office"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.OneDrive"
-				},
-				{
-					"PackageIdentifier" : "PostgreSQL.PostgreSQL.16"
-				},
-				{
-					"PackageIdentifier" : "GoLang.Go"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.msodbcsql.17"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.CLRTypesSQLServer.2019"
-				},
-				{
-					"PackageIdentifier" : "Logitech.OptionsPlus"
-				},
-				{
-					"PackageIdentifier" : "OpenJS.NodeJS.22"
+					"PackageIdentifier" : "Amazon.AWSCLI"
 				},
 				{
 					"PackageIdentifier" : "Amazon.AWSVPNClient"
 				},
 				{
-					"PackageIdentifier" : "Microsoft.WebDeploy"
-				},
-				{
-					"PackageIdentifier" : "Amazon.AWSCLI"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.VisualStudio.Community"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.Edge"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.VCRedist.2015+.x86"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.VCRedist.2015+.x64"
+					"PackageIdentifier" : "Amazon.Kiro"
 				},
 				{
 					"PackageIdentifier" : "Anthropic.Claude"
+				},
+				{
+					"PackageIdentifier" : "Atlassian.Sourcetree"
 				},
 				{
 					"PackageIdentifier" : "DBeaver.DBeaver.Community"
@@ -87,43 +51,49 @@
 					"PackageIdentifier" : "Figma.FigmaAgent"
 				},
 				{
-					"PackageIdentifier" : "Google.GeminiDesktop"
+					"PackageIdentifier" : "Git.Git"
 				},
 				{
 					"PackageIdentifier" : "GitHub.GitHubDesktop"
 				},
 				{
-					"PackageIdentifier" : "Powerformer.OpenDesign"
+					"PackageIdentifier" : "GoLang.Go"
 				},
 				{
-					"PackageIdentifier" : "Atlassian.Sourcetree"
+					"PackageIdentifier" : "Google.GeminiDesktop"
 				},
 				{
-					"PackageIdentifier" : "eza-community.eza"
-				},
-				{
-					"PackageIdentifier" : "sharkdp.bat"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.PowerToys"
-				},
-				{
-					"PackageIdentifier" : "Amazon.Kiro"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.Teams"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.AppInstaller"
+					"PackageIdentifier" : "Logitech.OptionsPlus"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.365Copilot"
 				},
 				{
+					"PackageIdentifier" : "Microsoft.AppInstaller"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.CLRTypesSQLServer.2019"
+				},
+				{
 					"PackageIdentifier" : "Microsoft.DotNet.Native.Runtime"
 				},
 				{
+					"PackageIdentifier" : "Microsoft.Edge"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.Office"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.OneDrive"
+				},
+				{
 					"PackageIdentifier" : "Microsoft.Outlook"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.PowerToys"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.Teams"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.UI.Xaml.2.7"
@@ -132,10 +102,25 @@
 					"PackageIdentifier" : "Microsoft.UI.Xaml.2.8"
 				},
 				{
+					"PackageIdentifier" : "Microsoft.VCLibs.14"
+				},
+				{
 					"PackageIdentifier" : "Microsoft.VCLibs.Desktop.14"
 				},
 				{
-					"PackageIdentifier" : "Microsoft.VCLibs.14"
+					"PackageIdentifier" : "Microsoft.VCRedist.2015+.x64"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCRedist.2015+.x86"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VisualStudio.Community"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.WSL"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.WebDeploy"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.WindowsAppRuntime.1.2"
@@ -156,7 +141,25 @@
 					"PackageIdentifier" : "Microsoft.WindowsTerminal"
 				},
 				{
-					"PackageIdentifier" : "Microsoft.WSL"
+					"PackageIdentifier" : "Microsoft.msodbcsql.17"
+				},
+				{
+					"PackageIdentifier" : "OpenAI.ChatGPT"
+				},
+				{
+					"PackageIdentifier" : "OpenJS.NodeJS.22"
+				},
+				{
+					"PackageIdentifier" : "PostgreSQL.PostgreSQL.16"
+				},
+				{
+					"PackageIdentifier" : "Powerformer.OpenDesign"
+				},
+				{
+					"PackageIdentifier" : "eza-community.eza"
+				},
+				{
+					"PackageIdentifier" : "sharkdp.bat"
 				}
 			],
 			"SourceDetails" : 
@@ -168,5 +171,5 @@
 			}
 		}
 	],
-	"WinGetVersion" : "1.29.380"
+	"WinGetVersion" : "1.30.320"
 }

@@ -45,3 +45,5 @@
     path = ~/.gitconfig-work
 [includeIf "gitdir/i:C:/git/dylankenneally/"]
     path = ~/.gitconfig-personal
+[includeIf "gitdir/i:C:/git/footprints/"]
+    path = ~/.gitconfig-personal
